@@ -9,7 +9,7 @@
 # 后续更新只需 npm run deploy 即可。
 # =============================================================================
 
-name = "HUBU-Exam"
+name = "hubu-exam"
 compatibility_date = "2026-07-01"
 
 # Pages 构建输出目录 —— 因为 index.html 在项目根目录，所以填 "."
