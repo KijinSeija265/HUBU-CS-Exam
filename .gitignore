@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+*.swp
+*.swo
+
+# Wrangler
+.wrangler/

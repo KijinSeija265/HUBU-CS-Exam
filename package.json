@@ -1,0 +1,14 @@
+{
+  "name": "hubu-exam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "湖北大学考试学习资料站",
+  "scripts": {
+    "build": "node generate-tree.js",
+    "deploy": "npm run build && wrangler pages deploy . --project-name hubu-exam",
+    "dev": "npx serve ."
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
